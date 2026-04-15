@@ -1,10 +1,8 @@
 from formulario import Formulario
 
 # **** Zona de código principal ****
-obj_formulario = Formulario() # creo una instancia
-aux_formulario = obj_formulario.iniciar_ventana() # ejecuto método del formulario
-obj_formulario.iniciar_preguntas() # retorno
+obj_formulario = Formulario()          # Creo una instancia de la clase
+aux_formulario = obj_formulario.iniciar_ventana()  # Ejecuto el método que construye la ventana
 
-# línea 8 es traer la ventana...
-aux_formulario.mainloop() # siempre ir al final
-
+# Línea 8: traer la ventana al bucle de eventos de Tkinter
+aux_formulario.mainloop()              # Siempre debe ir al final
